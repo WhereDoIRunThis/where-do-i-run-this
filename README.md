@@ -45,6 +45,7 @@ Isolated environments for code execution, coding agents and computer use.
 - [bhatti](https://bhatti.sh/) — **Self-hosted**. Create Linux VMs on your own hardware for agents and development environments. [details](https://wheredoirunthis.com/products/bhatti)
 - [Blaxel Sandboxes](https://blaxel.ai/platform/sandboxes) — **Hosted**. Infrastructure for autonomous agents. [details](https://wheredoirunthis.com/products/blaxel)
 - [Boat \(formerly Box\)](https://boat.dev/) — **Hosted**. Most powerful &amp; affordable cloud VMs for agents. [details](https://wheredoirunthis.com/products/boat)
+- [Brickie](https://github.com/hatchet-dev/brickie) — **Self-hosted**. Run durable sandboxes in your own cloud / k8s cluster. [details](https://wheredoirunthis.com/products/brickie)
 - [Brig](https://www.brig.sh/) — **Self-hosted**. MicroVM sandbox for AI coding agents. [details](https://wheredoirunthis.com/products/brig)
 - [Browserbase](https://www.browserbase.com/) — **Hosted**. Cloud browsers for web agents, automation, scraping and testing. [details](https://wheredoirunthis.com/products/browserbase)
 - [Celesto AI](https://celesto.ai/) — **Open core**. Sandboxes for code execution, browser automation and computer-use agents. [details](https://wheredoirunthis.com/products/celesto)
@@ -241,6 +242,7 @@ Build and publish websites.
 Run background tasks, agents and multi-step workflows.
 
 - [Claude Managed Agents](https://claude.com/platform/api) — **Hosted**. Hosted workflow and background task execution. [details](https://wheredoirunthis.com/products/claude-managed-agents)
+- [Hatchet](https://hatchet.run/) — **Open core**. Orchestration layer for modern apps. [details](https://wheredoirunthis.com/products/hatchet)
 - [n8n](https://n8n.io/) — **Open core**. AI workflow automation platform for technical teams. [details](https://wheredoirunthis.com/products/n8n)
 - [Omnara](https://www.omnara.com/) — **Open core**. Open-source alternative to Claude Managed Agents. [details](https://wheredoirunthis.com/products/omnara)
 - [OpenComputer](https://opencomputer.dev/) — **Hosted**. Blazing cloud coding agents. [details](https://wheredoirunthis.com/products/opencomputer)
