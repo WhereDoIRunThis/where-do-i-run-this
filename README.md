@@ -153,6 +153,7 @@ Functions, containers and on-demand compute runtimes.
 - [Koyeb](https://www.koyeb.com/) — **Hosted**. Deploy APIs, applications, GPU inference and agent workloads. [details](https://wheredoirunthis.com/products/koyeb)
 - [Kyushu](https://kyushu.dev/) — **Self-hosted**. Self-hostable function and compute workload runtime. [details](https://wheredoirunthis.com/products/kyushu)
 - [Modal](https://modal.com/) — **Hosted**. Serverless compute for model inference, training, batch jobs and agent sandboxes. [details](https://wheredoirunthis.com/products/modal)
+- [Mojave](https://mojave.sh/) — **Hosted**. Run long jobs without managing servers. [details](https://wheredoirunthis.com/products/mojave)
 - [NVCF \(NVIDIA Cloud Functions\)](https://github.com/NVIDIA/nvcf) — **Self-hosted**. Self-managed GPU functions, streaming and batch workloads on Kubernetes. [details](https://wheredoirunthis.com/products/nvcf)
 - [Recurse](https://recurse.run/) — **Hosted**. Serverless harness for agents to create custom agents and deploy them as tools, MCPs, or bots. [details](https://wheredoirunthis.com/products/recurse)
 - [Rivet](https://rivet.dev/) — **Open core**. Run and scale agents. [details](https://wheredoirunthis.com/products/rivet)
