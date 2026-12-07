@@ -86,6 +86,7 @@ Isolated environments for code execution, coding agents and computer use.
 - [smolvm](https://smolmachines.com/) — **Open core**. Isolated Linux VMs. [details](https://wheredoirunthis.com/products/smolvm)
 - [Superconductor](https://www.superconductor.com/) — **Hosted**. Multiplayer AI workspace for teams and coding agents. [details](https://wheredoirunthis.com/products/superconductor)
 - [Superserve](https://www.superserve.ai/) — **Hosted**. Virtual machines for long-running agents. [details](https://wheredoirunthis.com/products/superserve)
+- [Telnyx CPU Sandbox](https://telnyx.com/products/cpu-sandbox) — **Hosted**. Hosted Linux microVM sandboxes for agent code, with live-state pause, snapshots and forks. [details](https://wheredoirunthis.com/products/telnyx-cpu-sandboxes)
 - [Tencent Cloud Agent Runtime \(Agent Sandbox / AGS\)](https://cloud.tencent.com/product/ags) — **Hosted**. Agent sandboxes for code execution, browser and desktop use, and evaluations. [details](https://wheredoirunthis.com/products/tencent-cloud-ags)
 - [Tensorlake](https://www.tensorlake.ai/) — **Hosted**. Composable infrastructure for agents. [details](https://wheredoirunthis.com/products/tensorlake)
 - [Vercel Sandbox](https://vercel.com/sandbox) — **Hosted**. Linux sandboxes for untrusted code, coding agents, tests and application previews. [details](https://wheredoirunthis.com/products/vercel-sandbox)
