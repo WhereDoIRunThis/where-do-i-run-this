@@ -122,6 +122,7 @@ Platforms for deploying applications, services and background workers.
 - [Aptible](https://www.aptible.com/) — **Hosted**. Application and database hosting for production workloads, including regulated SaaS. [details](https://wheredoirunthis.com/products/aptible)
 - [Canine](https://canine.sh/) — **Open core**. Deploy web apps, background jobs and containers to your own Kubernetes cluster. [details](https://wheredoirunthis.com/products/canine)
 - [Clever Cloud](https://www.clever.cloud/) — **Hosted**. Fully managed cloud you deserve. [details](https://wheredoirunthis.com/products/clever-cloud)
+- [CreateOS Studio](https://createos.sh/products) — **Hosted**. CreateOS Studio takes the agents you already have to production. [details](https://wheredoirunthis.com/products/createos-studio)
 - [Dcubix Magic Apps](https://www.dcubix.com/magic-apps/) — **Hosted**. Build and deploy apps from GitHub with automatic scaling across selected regions. [details](https://wheredoirunthis.com/products/dcubix-magic-apps)
 - [DigitalOcean App Platform](https://www.digitalocean.com/products/app-platform) — **Hosted**. Managed hosting for web services, static sites, workers and scheduled jobs. [details](https://wheredoirunthis.com/products/digitalocean-app-platform)
 - [Fly.io](https://fly.io/) — **Hosted**. Deploy containerized applications and stateful services on distributed virtual machines. [details](https://wheredoirunthis.com/products/fly-io)
@@ -269,6 +270,7 @@ Backend services such as databases, authentication and storage.
 Other places and tools for running workloads.
 
 - [kagent](https://kagent.dev/) — **Self-hosted**. Run agents and multi-agent workflows on Kubernetes. [details](https://wheredoirunthis.com/products/kagent)
+- [NodeOps Console](https://nodeops.network/console) — **Hosted**. Deploy a node in one click. [details](https://wheredoirunthis.com/products/nodeops-console)
 
 ## Contributing
 
