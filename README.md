@@ -46,12 +46,13 @@ Isolated environments for code execution, coding agents and computer use.
 - [Blaxel Sandboxes](https://blaxel.ai/platform/sandboxes) — **Hosted**. Infrastructure for autonomous agents. [details](https://wheredoirunthis.com/products/blaxel)
 - [Boat \(formerly Box\)](https://boat.dev/) — **Hosted**. Most powerful &amp; affordable cloud VMs for agents. [details](https://wheredoirunthis.com/products/boat)
 - [Brickie](https://github.com/hatchet-dev/brickie) — **Self-hosted**. Run durable sandboxes in your own cloud / k8s cluster. [details](https://wheredoirunthis.com/products/brickie)
-- [Brig](https://www.brig.sh/) — **Self-hosted**. MicroVM sandbox for AI coding agents. [details](https://wheredoirunthis.com/products/brig)
+- [Brig](https://www.brig.sh/) — **Self-hosted**. Each agent gets its own microVM on your Mac or Linux machine. [details](https://wheredoirunthis.com/products/brig)
 - [Browserbase](https://www.browserbase.com/) — **Hosted**. Cloud browsers for web agents, automation, scraping and testing. [details](https://wheredoirunthis.com/products/browserbase)
 - [Canter Linux Sandboxes](https://canter.dev/sandboxes/computers) — **Open core**. Isolated Linux cloud computers your agent operates. [details](https://wheredoirunthis.com/products/canter-sandboxes)
 - [Celesto](https://celesto.ai/) — **Open core**. Cloud Linux sandboxes for AI agents. [details](https://wheredoirunthis.com/products/celesto)
 - [Cloudflare Sandboxes](https://www.cloudflare.com/products/sandboxes/) — **Hosted**. Run untrusted code in isolated environments. [details](https://wheredoirunthis.com/products/cloudflare-sandboxes)
 - [co:op](https://coop.dryga.com/) — **Self-hosted**. You need a sandbox. [details](https://wheredoirunthis.com/products/coop)
+- [CoreWeave Sandboxes](https://www.coreweave.com/products/coreweave-forge/coreweave-sandboxes) — **Hosted**. Run agent tools, evaluations, and training workloads in isolated environments on CoreWeave. [details](https://wheredoirunthis.com/products/coreweave)
 - [Cua Spaces](https://cua.ai/) — **Open core**. Combine your existing computers into one supercomputer. [details](https://wheredoirunthis.com/products/cua)
 - [Cube Sandbox \(CubeSandbox\)](https://cubesandbox.com/) — **Self-hosted**. Sandbox service for agent code, browser automation and desktop workflows. [details](https://wheredoirunthis.com/products/cubesandbox)
 - [Daytona](https://www.daytona.io/) — **Hosted**. Infrastructure for Running AI-Generated Code. [details](https://wheredoirunthis.com/products/daytona)
@@ -68,7 +69,7 @@ Isolated environments for code execution, coding agents and computer use.
 - [Isorun](https://isorun.ai/) — **Hosted**. Linux sandboxes for agent code, browser use and forked experiments. [details](https://wheredoirunthis.com/products/isorun)
 - [Judge0](https://judge0.com/) — **Open core**. Sandboxed open-source online code execution system for humans and AI. [details](https://wheredoirunthis.com/products/judge0)
 - [Leap0](https://leap0.dev/) — **Hosted**. Safest way to run untrusted code. [details](https://wheredoirunthis.com/products/leap0)
-- [Lifo](https://lifo.sh/) — **Self-hosted**. Tiny Linux-like OS in TypeScript, for browsers, Node and serverless functions. [details](https://wheredoirunthis.com/products/lifo)
+- [Lifo](https://lifo.sh/) — **Self-hosted**. Whole OS for your agent, in 0.3 MB of TypeScript. [details](https://wheredoirunthis.com/products/lifo)
 - [microsandbox](https://microsandbox.dev/) — **Open core**. Open-source microVM sandboxes for agents and untrusted code. [details](https://wheredoirunthis.com/products/microsandbox)
 - [MIOSA](https://miosa.ai/) — **Hosted**. Infrastructure for agent-built software. [details](https://wheredoirunthis.com/products/miosa)
 - [Morph Cloud](https://www.morph.so/) — **Hosted**. Cloud computers for every agent. [details](https://wheredoirunthis.com/products/morph-cloud)
@@ -82,14 +83,13 @@ Isolated environments for code execution, coding agents and computer use.
 - [Runtime Cloud](https://www.runtm.com/) — **Hosted**. AI agent harness for payment teams. [details](https://wheredoirunthis.com/products/runtm)
 - [sandbox-run](https://github.com/sandbox-utils/sandbox-run) — **Self-hosted**. Run commands in a native Linux namespace sandbox. [details](https://wheredoirunthis.com/products/sandbox-run)
 - [Sandbox0](https://sandbox0.ai/) — **Hosted**. AI agent sandboxes. [details](https://wheredoirunthis.com/products/sandbox0)
-- [sandboxd \(formerly sandboxed\)](https://sandboxd.io/) — **Self-hosted**. Open-source, self-hosted AI app builder. [details](https://wheredoirunthis.com/products/sandboxed)
+- [sandboxd \(formerly sandboxed\)](https://sandboxd.io/) — **Self-hosted**. Open-source engine for isolated app and agent sandboxes on your own server. [details](https://wheredoirunthis.com/products/sandboxed)
 - [SlicerVM \(Slicer\)](https://slicervm.com/) — **Hosted**. Linux microVMs for agents and development on Macs, servers or cloud infrastructure. [details](https://wheredoirunthis.com/products/slicervm)
 - [smolvm](https://smolmachines.com/) — **Open core**. Isolated Linux VMs. [details](https://wheredoirunthis.com/products/smolvm)
 - [StaticBox](https://staticbox.co/) — **Hosted**. Always-on hosted Chrome browser for AI agents. [details](https://wheredoirunthis.com/products/staticbox)
 - [Superconductor](https://www.superconductor.com/) — **Hosted**. Multiplayer AI workspace for teams and coding agents. [details](https://wheredoirunthis.com/products/superconductor)
 - [Superserve](https://www.superserve.ai/) — **Hosted**. Virtual machines for long-running agents. [details](https://wheredoirunthis.com/products/superserve)
 - [Telnyx CPU Sandbox](https://telnyx.com/products/cpu-sandbox) — **Hosted**. Hosted Linux microVM sandboxes for agent code, with live-state pause, snapshots and forks. [details](https://wheredoirunthis.com/products/telnyx-cpu-sandboxes)
-- [Tencent Cloud Agent Runtime \(Agent Sandbox / AGS\)](https://cloud.tencent.com/product/ags) — **Hosted**. Agent sandboxes for code execution, browser and desktop use, and evaluations. [details](https://wheredoirunthis.com/products/tencent-cloud-ags)
 - [Tensorlake](https://www.tensorlake.ai/) — **Hosted**. Composable infrastructure for agents. [details](https://wheredoirunthis.com/products/tensorlake)
 - [Vercel Sandbox](https://vercel.com/sandbox) — **Hosted**. Linux sandboxes for untrusted code, coding agents, tests and application previews. [details](https://wheredoirunthis.com/products/vercel-sandbox)
 - [Vibemon](https://github.com/stencil-hq/vibemon) — **Self-hosted**. Self-hosted E2B-compatible sandboxes on KVM and HVF microVMs, with copy-on-write forks and pause/resume. [details](https://wheredoirunthis.com/products/vibemon)
@@ -113,6 +113,7 @@ Longer-lived machines and development environments.
 - [machine0](https://machine0.io/) — **Hosted**. Powerful &amp; Persistent Virtual Machines. [details](https://wheredoirunthis.com/products/machine0)
 - [Maritime](https://maritime.sh/) — **Hosted**. Managed hosting for AI agents, with persistent agent boxes, ephemeral sandboxes, Linux and Windows desktops, and Android phones. [details](https://wheredoirunthis.com/products/maritime)
 - [Multipass](https://canonical.com/multipass) — **Self-hosted**. Ubuntu VMs on demand for any workstation. [details](https://wheredoirunthis.com/products/multipass)
+- [Namespace Devboxes](https://namespace.so/devbox) — **Hosted**. Sandboxes aren't enough. [details](https://wheredoirunthis.com/products/namespace)
 - [Orgo](https://www.orgo.ai/) — **Hosted**. Computers for Agents. [details](https://wheredoirunthis.com/products/orgo)
 - [ShellBox](https://shellbox.dev/) — **Hosted**. Linux machines with SSH access, duplication and scale-to-zero hosting. [details](https://wheredoirunthis.com/products/shellbox)
 - [Sprites](https://fly.io/sprites/) — **Hosted**. Persistent Linux environments for agents, development and long-lived services. [details](https://wheredoirunthis.com/products/sprites)
@@ -141,6 +142,7 @@ Platforms for deploying applications, services and background workers.
 - [Render](https://render.com/) — **Hosted**. Hosting for web services, static sites, workers, scheduled jobs and databases. [details](https://wheredoirunthis.com/products/render)
 - [Sealos](https://sealos.io/) — **Open core**. Deploy full-stack apps from a repo, docker image, template, or prompt. [details](https://wheredoirunthis.com/products/sealos)
 - [Specific](https://specific.dev/) — **Hosted**. Cloud platform built for coding agents. [details](https://wheredoirunthis.com/products/specific)
+- [Tencent Cloud Agent Runtime \(AGS\)](https://cloud.tencent.com/product/ags) — **Hosted**. Managed infrastructure for deploying and operating agents, with execution, sessions, tool governance, observability and memory. [details](https://wheredoirunthis.com/products/tencent-cloud-ags)
 - [Upsun Cloud \(formerly Platform.sh\)](https://upsun.com/cloud/) — **Hosted**. Cloud application platform that runs your apps. [details](https://wheredoirunthis.com/products/platform-sh)
 - [Vercel](https://vercel.com/) — **Hosted**. Web application deployments with previews, serverless functions and durable workflows. [details](https://wheredoirunthis.com/products/vercel)
 
@@ -150,7 +152,7 @@ Functions, containers and on-demand compute runtimes.
 
 - [Alibaba Cloud AgentRun \(函数计算 AgentRun\)](https://www.aliyun.com/product/fc/agentrun) — **Hosted**. All-in-one Agentic AI infrastructure platform that is code-centric, open, and composable. [details](https://wheredoirunthis.com/products/alibaba-cloud-agentrun)
 - [Beam](https://www.beam.cloud/) — **Open core**. Compute for agents. [details](https://wheredoirunthis.com/products/beam)
-- [Chutes](https://chutes.ai/) — **Open core**. Serverless model inference and custom AI applications. [details](https://wheredoirunthis.com/products/chutes)
+- [Chutes](https://chutes.ai/) — **Open core**. Build on open intelligence. [details](https://wheredoirunthis.com/products/chutes)
 - [Deno Deploy](https://deno.com/deploy) — **Hosted**. Serverless JavaScript and TypeScript hosting for web applications, APIs and scheduled tasks. [details](https://wheredoirunthis.com/products/deno)
 - [Grains](https://grains.run/) — **Hosted**. Deploy, run, manage, and monetize AI agents. [details](https://wheredoirunthis.com/products/grains)
 - [Koyeb](https://www.koyeb.com/) — **Hosted**. Deploy APIs, applications, GPU inference and agent workloads. [details](https://wheredoirunthis.com/products/koyeb)
@@ -166,7 +168,6 @@ Functions, containers and on-demand compute runtimes.
 
 GPU infrastructure for training, inference and other compute workloads.
 
-- [CoreWeave \(CoreWeave Sandboxes\)](https://www.coreweave.com/) — **Hosted**. Run agent tools, evaluations, and training workloads in isolated environments on CoreWeave. [details](https://wheredoirunthis.com/products/coreweave)
 - [Crusoe Cloud](https://www.crusoe.ai/cloud) — **Hosted**. World's favorite AI cloud. [details](https://wheredoirunthis.com/products/crusoe)
 - [Hyperstack](https://www.hyperstack.cloud/) — **Hosted**. On-Demand Cloud GPU Solutions for AI &amp; ML. [details](https://wheredoirunthis.com/products/hyperstack)
 - [Jarvislabs](https://jarvislabs.ai/) — **Hosted**. Hosted gPU compute infrastructure. [details](https://wheredoirunthis.com/products/jarvislabs)
@@ -192,7 +193,7 @@ Run application logic close to users at the network edge.
 
 - [Akamai EdgeWorkers](https://www.akamai.com/products/serverless-computing-edgeworkers) — **Hosted**. Create functions at the edge on the most distributed serverless platform. [details](https://wheredoirunthis.com/products/akamai)
 - [bunny.net \(Edge Scripting + Magic Containers\)](https://bunny.net/) — **Hosted**. JavaScript and TypeScript edge functions for HTTP APIs and CDN middleware. [details](https://wheredoirunthis.com/products/bunny)
-- [Cloudflare \(Workers / Developer Platform\)](https://www.cloudflare.com/) — **Hosted**. Serverless JavaScript and TypeScript functions on the Cloudflare network. [details](https://wheredoirunthis.com/products/cloudflare)
+- [Cloudflare \(Workers / Developer Platform\)](https://www.cloudflare.com/developer-platform/) — **Hosted**. All the primitives you need to build full-stack and AI applications. [details](https://wheredoirunthis.com/products/cloudflare)
 - [Fastly Compute](https://www.fastly.com/products/edge-compute) — **Hosted**. WebAssembly edge compute for HTTP applications, APIs and request processing. [details](https://wheredoirunthis.com/products/fastly)
 - [Wasmer Edge](https://wasmer.io/) — **Hosted**. Universal compute. [details](https://wheredoirunthis.com/products/wasmer)
 
@@ -209,7 +210,6 @@ Virtual machines and infrastructure you can build on.
 - [Gcore Edge Cloud](https://gcore.com/cloud) — **Hosted**. Hosted compute and infrastructure services. [details](https://wheredoirunthis.com/products/gcore)
 - [IONOS CLOUD](https://cloud.ionos.com/) — **Hosted**. Uncompromising cloud performance. [details](https://wheredoirunthis.com/products/ionos)
 - [Kamatera](https://www.kamatera.com/) — **Hosted**. Enterprise-Grade Cloud Infrastructure. [details](https://wheredoirunthis.com/products/kamatera)
-- [Namespace](https://namespace.so/) — **Hosted**. Cloud development machines, CI runners, container builds and build caching. [details](https://wheredoirunthis.com/products/namespace)
 - [Scaleway](https://www.scaleway.com/en/) — **Hosted**. Cloud infrastructure with virtual machines, containers, databases and GPU services. [details](https://wheredoirunthis.com/products/scaleway)
 - [STACKIT](https://stackit.com/en) — **Hosted**. Sovereign cloud for Europe. [details](https://wheredoirunthis.com/products/stackit)
 - [Ubicloud](https://www.ubicloud.com/) — **Open core**. Self-hostable cloud infrastructure with virtual machines and managed services. [details](https://wheredoirunthis.com/products/ubicloud)
@@ -232,21 +232,21 @@ Build and host applications with AI assistance.
 - [Lovable](https://lovable.dev/) — **Hosted**. Build and host web apps, websites and internal tools through AI chat. [details](https://wheredoirunthis.com/products/lovable)
 - [Manus](https://manus.im/) — **Hosted**. Hosted aI-assisted application building and hosting. [details](https://wheredoirunthis.com/products/manus)
 - [Playcode](https://playcode.io/) — **Hosted**. AI-assisted app builder with website publishing and application backends. [details](https://wheredoirunthis.com/products/playcode)
-- [Prized](https://prized.dev/) — **Hosted**. Build internal tools with AI. [details](https://wheredoirunthis.com/products/prized)
-- [Remy](https://goremy.ai/) — **Hosted**. AI agent that builds, ships, and runs products. [details](https://wheredoirunthis.com/products/goremy)
+- [Prized](https://tools.prized.dev/) — **Hosted**. Build internal tools with AI. [details](https://wheredoirunthis.com/products/prized)
+- [Remy Cloud](https://goremy.ai/) — **Hosted**. Own your business software. [details](https://wheredoirunthis.com/products/goremy)
 - [Replit](https://replit.com/) — **Hosted**. Describe what you want. [details](https://wheredoirunthis.com/products/replit)
 
 ## Website builder
 
 Build and publish websites.
 
-- [Framer](https://www.framer.com/) — **Hosted**. Go from idea to launch with an agent that designs and builds on the canvas. [details](https://wheredoirunthis.com/products/framer)
+- [Framer](https://www.framer.com/) — **Hosted**. Framer is the pro website builder with a world-class design agent. [details](https://wheredoirunthis.com/products/framer)
 
 ## Workflow engine
 
 Run background tasks, agents and multi-step workflows.
 
-- [Claude Managed Agents](https://claude.com/platform/api) — **Hosted**. Hosted workflow and background task execution. [details](https://wheredoirunthis.com/products/claude-managed-agents)
+- [Claude Managed Agents \(Anthropic-hosted\)](https://claude.com/platform/api) — **Hosted**. Anthropic operates this hosted agent harness for long-running, asynchronous work. [details](https://wheredoirunthis.com/products/claude-managed-agents)
 - [Hatchet](https://hatchet.run/) — **Open core**. Orchestration layer for modern apps. [details](https://wheredoirunthis.com/products/hatchet)
 - [n8n](https://n8n.io/) — **Open core**. AI workflow automation platform for technical teams. [details](https://wheredoirunthis.com/products/n8n)
 - [Omnara](https://www.omnara.com/) — **Open core**. Open-source alternative to Claude Managed Agents. [details](https://wheredoirunthis.com/products/omnara)
